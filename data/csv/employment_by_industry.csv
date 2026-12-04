@@ -1,61 +1,61 @@
 industry,level,series,as_of,employment_thousands,year_earlier,ten_years_earlier,share_of_nonfarm_pct
-Total nonfarm payrolls,0,PAYEMS,2026-10-01,159293.0,158408.0,145065.0,100.0
-Health care and social assistance,0,CES6562000001,2026-10-01,24004.6,23485.8,19219.6,15.069
-"Ambulatory care (doctors' offices, outpatient clinics, labs, home health)",1,CES6562100001,2026-10-01,9280.5,9081.4,7154.4,5.826
-Hospitals,1,CES6562200001,2026-10-01,5816.0,5690.2,5038.1,3.651
-Nursing and residential care,1,CES6562300001,2026-10-01,3495.5,3443.8,3327.0,2.194
-Social assistance,1,CES6562400001,2026-10-01,5412.6,5270.4,3700.1,3.398
-Child care,1,CES6562440001,2026-10-01,1080.2,1092.0,916.8,0.678
-Government,0,USGOVT,2026-10-01,23332.0,23390.0,22295.0,14.647
-Public schools (local government education),1,CES9093161101,2026-10-01,8209.3,8239.6,7919.1,5.154
-"Local government, other than schools",1,CES9093200001,2026-10-01,6966.4,6909.7,6439.6,4.373
-"State government, other than education",1,CES9092200001,2026-10-01,2868.6,2870.7,2685.2,1.801
-State universities and colleges (state government education),1,CES9092161101,2026-10-01,2610.8,2622.4,2447.1,1.639
-"Federal government, civilian",1,CES9091000001,2026-10-01,2677.0,2748.0,2804.0,1.681
-U.S. Postal Service,1,CES9091912001,2026-10-01,602.5,591.2,611.9,0.378
-Retail trade,0,USTRADE,2026-10-01,15501.3,15438.0,15830.8,9.731
-General merchandise stores,1,CES4245200001,2026-10-01,3287.5,3234.4,3247.2,2.064
-Grocery and other food stores,1,CES4244500001,2026-10-01,3243.4,3266.0,3162.1,2.036
-Leisure and hospitality,0,USLAH,2026-10-01,16964.0,16948.0,15780.0,10.65
-Restaurants and bars,1,CES7072200001,2026-10-01,12383.7,12326.5,11539.8,7.774
-Hotels and other accommodation,1,CES7072100001,2026-10-01,1920.4,1924.2,1967.7,1.206
-"Arts, entertainment, and recreation",1,CES7071000001,2026-10-01,2659.9,2697.6,2272.0,1.67
-Professional and business services,0,USPBS,2026-10-01,22604.0,22335.0,20303.0,14.19
-Computer systems design and related services,1,CES6054150001,2026-10-01,2354.1,2379.7,2016.4,1.478
-Management and technical consulting,1,CES6054160001,2026-10-01,1905.7,1860.0,1412.0,1.196
-Architecture and engineering services,1,CES6054130001,2026-10-01,1787.0,1736.8,1408.7,1.122
-Scientific research and development services,1,CES6054170001,2026-10-01,925.1,906.9,664.7,0.581
-Legal services,1,CES6054110001,2026-10-01,1251.2,1228.4,1127.1,0.785
-"Accounting, tax, and payroll services",1,CES6054120001,2026-10-01,1125.9,1126.4,982.8,0.707
-Employment services (temp and staffing agencies),1,CES6056130001,2026-10-01,3228.9,3137.7,3543.6,2.027
-Manufacturing,0,MANEMP,2026-10-01,12681.0,12603.0,12316.0,7.961
-Food manufacturing,1,CES3231100001,2026-10-01,1771.0,1785.0,1567.5,1.112
-Motor vehicles and parts,1,CES3133600101,2026-10-01,965.5,955.6,949.0,0.606
-Aerospace products and parts,1,CES3133640001,2026-09-01,598.6,566.3,489.6,0.376
-Computers and electronic products,1,CES3133400001,2026-10-01,1008.3,990.7,1011.7,0.633
-Fabricated metal products,1,CES3133200001,2026-10-01,1468.6,1438.7,1413.7,0.922
-Machinery,1,CES3133300001,2026-10-01,1104.0,1084.6,1067.5,0.693
-Chemicals (including pharmaceuticals),1,CES3232500001,2026-10-01,906.9,903.6,813.3,0.569
-Construction,0,USCONS,2026-10-01,8367.0,8243.0,6799.0,5.253
-Transportation and warehousing,0,CES4300000001,2026-10-01,6636.1,6619.1,5047.4,4.166
-Trucking,1,CES4348400001,2026-10-01,1471.3,1472.6,1450.6,0.924
-Warehousing and storage,1,CES4349300001,2026-10-01,1839.2,1839.9,956.4,1.155
-Couriers and package delivery,1,CES4349200001,2026-10-01,1107.4,1097.3,652.3,0.695
-Airlines,1,CES4348100001,2026-10-01,574.0,570.8,481.5,0.36
-Financial activities,0,USFIRE,2026-10-01,9085.0,9184.0,8332.0,5.703
-Insurance,1,CES5552400001,2026-10-01,2917.8,3007.5,2612.4,1.832
-Banks and other lenders,1,CES5552200001,2026-10-01,2528.1,2563.1,2623.1,1.587
-Real estate,1,CES5553100001,2026-10-01,1848.8,1852.7,1570.9,1.161
-Wholesale trade,0,USWTRADE,2026-10-01,6068.8,6054.6,5799.7,3.81
-Private schools and colleges,0,CES6561000001,2026-10-01,4053.3,4047.2,3607.1,2.545
-Private colleges and universities,1,CES6561130001,2026-09-01,1800.2,1829.0,1823.5,1.13
-Other services,0,USSERV,2026-10-01,6045.0,5999.0,5720.0,3.795
-"Religious, civic, and professional organizations",1,CES8081300001,2026-10-01,2944.2,2932.3,2968.2,1.848
-Repair and maintenance,1,CES8081100001,2026-10-01,1476.3,1469.3,1296.8,0.927
-Information,0,USINFO,2026-10-01,2734.0,2853.0,2814.0,1.716
-Software publishers,1,CES5051320001,2026-09-01,653.8,661.4,363.9,0.41
-Telecommunications,1,CES5051700001,2026-10-01,559.1,594.1,798.1,0.351
-Mining and logging,0,USMINE,2026-10-01,605.0,606.0,644.0,0.38
-Oil and gas extraction,1,CES1021100001,2026-10-01,113.9,115.7,158.6,0.072
-Utilities,0,CES4422000001,2026-10-01,611.5,601.9,556.8,0.384
-"Farming (household survey, not in payrolls)",0,LNS12034560,2026-10-01,2444.0,,2320.0,
+Total nonfarm payrolls,0,PAYEMS,2026-11-01,159209.0,158449.0,145183.0,100.0
+Health care and social assistance,0,CES6562000001,2026-11-01,24016.2,23545.7,19254.3,15.085
+"Ambulatory care (doctors' offices, outpatient clinics, labs, home health)",1,CES6562100001,2026-11-01,9269.9,9111.9,7167.6,5.822
+Hospitals,1,CES6562200001,2026-11-01,5823.5,5701.3,5047.0,3.658
+Nursing and residential care,1,CES6562300001,2026-11-01,3504.7,3452.2,3328.6,2.201
+Social assistance,1,CES6562400001,2026-11-01,5418.1,5280.3,3711.1,3.403
+Child care,1,CES6562440001,2026-11-01,1081.2,1097.5,919.2,0.679
+Government,0,USGOVT,2026-11-01,23317.0,23359.0,22277.0,14.646
+Public schools (local government education),1,CES9093161101,2026-11-01,8194.4,8237.6,7899.8,5.147
+"Local government, other than schools",1,CES9093200001,2026-11-01,6968.7,6907.0,6443.7,4.377
+"State government, other than education",1,CES9092200001,2026-11-01,2875.6,2875.1,2685.4,1.806
+State universities and colleges (state government education),1,CES9092161101,2026-11-01,2608.8,2605.8,2449.4,1.639
+"Federal government, civilian",1,CES9091000001,2026-11-01,2670.0,2733.0,2798.0,1.677
+U.S. Postal Service,1,CES9091912001,2026-11-01,597.2,592.6,608.7,0.375
+Retail trade,0,USTRADE,2026-11-01,15475.1,15437.1,15785.8,9.72
+General merchandise stores,1,CES4245200001,2026-11-01,3301.2,3232.0,3238.3,2.074
+Grocery and other food stores,1,CES4244500001,2026-11-01,3232.7,3262.5,3160.5,2.03
+Leisure and hospitality,0,USLAH,2026-11-01,16922.0,16936.0,15826.0,10.629
+Restaurants and bars,1,CES7072200001,2026-11-01,12340.0,12348.1,11554.8,7.751
+Hotels and other accommodation,1,CES7072100001,2026-11-01,1916.2,1923.5,1978.4,1.204
+"Arts, entertainment, and recreation",1,CES7071000001,2026-11-01,2665.7,2664.8,2293.1,1.674
+Professional and business services,0,USPBS,2026-11-01,22588.0,22391.0,20340.0,14.188
+Computer systems design and related services,1,CES6054150001,2026-11-01,2351.1,2381.5,2021.1,1.477
+Management and technical consulting,1,CES6054160001,2026-11-01,1908.1,1868.3,1411.6,1.198
+Architecture and engineering services,1,CES6054130001,2026-11-01,1793.3,1742.5,1408.8,1.126
+Scientific research and development services,1,CES6054170001,2026-11-01,929.2,911.9,665.6,0.584
+Legal services,1,CES6054110001,2026-11-01,1253.4,1229.9,1127.9,0.787
+"Accounting, tax, and payroll services",1,CES6054120001,2026-11-01,1129.9,1134.0,987.7,0.71
+Employment services (temp and staffing agencies),1,CES6056130001,2026-11-01,3211.0,3156.4,3554.2,2.017
+Manufacturing,0,MANEMP,2026-11-01,12697.0,12593.0,12311.0,7.975
+Food manufacturing,1,CES3231100001,2026-11-01,1769.5,1781.2,1569.1,1.111
+Motor vehicles and parts,1,CES3133600101,2026-11-01,967.6,955.3,950.2,0.608
+Aerospace products and parts,1,CES3133640001,2026-10-01,600.2,569.3,488.8,0.377
+Computers and electronic products,1,CES3133400001,2026-11-01,1010.8,989.3,1010.5,0.635
+Fabricated metal products,1,CES3133200001,2026-11-01,1470.5,1439.9,1411.6,0.924
+Machinery,1,CES3133300001,2026-11-01,1105.2,1084.8,1065.6,0.694
+Chemicals (including pharmaceuticals),1,CES3232500001,2026-11-01,907.9,903.6,813.5,0.57
+Construction,0,USCONS,2026-11-01,8372.0,8279.0,6823.0,5.258
+Transportation and warehousing,0,CES4300000001,2026-11-01,6619.6,6560.2,5064.8,4.158
+Trucking,1,CES4348400001,2026-11-01,1473.6,1467.8,1452.5,0.926
+Warehousing and storage,1,CES4349300001,2026-11-01,1836.4,1842.0,964.5,1.153
+Couriers and package delivery,1,CES4349200001,2026-11-01,1081.8,1043.4,657.2,0.679
+Airlines,1,CES4348100001,2026-11-01,576.8,571.6,482.3,0.362
+Financial activities,0,USFIRE,2026-11-01,9082.0,9185.0,8344.0,5.704
+Insurance,1,CES5552400001,2026-11-01,2920.6,2997.8,2617.2,1.834
+Banks and other lenders,1,CES5552200001,2026-11-01,2518.0,2564.2,2626.1,1.582
+Real estate,1,CES5553100001,2026-11-01,1850.6,1856.2,1577.3,1.162
+Wholesale trade,0,USWTRADE,2026-11-01,6064.0,6048.2,5801.1,3.809
+Private schools and colleges,0,CES6561000001,2026-11-01,4055.0,4043.3,3610.8,2.547
+Private colleges and universities,1,CES6561130001,2026-10-01,1804.2,1818.9,1832.1,1.133
+Other services,0,USSERV,2026-11-01,6045.0,6015.0,5729.0,3.797
+"Religious, civic, and professional organizations",1,CES8081300001,2026-11-01,2940.5,2937.4,2975.0,1.847
+Repair and maintenance,1,CES8081100001,2026-11-01,1475.2,1472.1,1297.7,0.927
+Information,0,USINFO,2026-11-01,2739.0,2848.0,2812.0,1.72
+Software publishers,1,CES5051320001,2026-10-01,655.9,657.6,365.1,0.412
+Telecommunications,1,CES5051700001,2026-11-01,555.2,591.2,799.0,0.349
+Mining and logging,0,USMINE,2026-11-01,607.0,605.0,647.0,0.381
+Oil and gas extraction,1,CES1021100001,2026-11-01,113.5,116.5,157.0,0.071
+Utilities,0,CES4422000001,2026-11-01,610.0,603.8,557.1,0.383
+"Farming (household survey, not in payrolls)",0,LNS12034560,2026-11-01,2453.0,2200.0,2382.0,
